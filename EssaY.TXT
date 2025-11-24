@@ -1,0 +1,24 @@
+1. What is the difference between forEach and for...of? When would you use each?
+
+`forEach` cannot use break/continue and works only on arrays; `for...of` supports breaking and works on any iterable.
+Use `forEach` for simple array processing, and `for...of` when you need control or async/await.
+
+2. What is hoisting and what is the Temporal Dead Zone (TDZ)?
+
+Hoisting means variable declarations are moved up, but `var` becomes undefined while `let/const` don’t initialize.
+TDZ is the period where `let/const` exist but cannot be accessed before their declaration.
+
+3. What are the main differences between == and ===?
+
+`==` compares values with type coercion, while `===` compares both value and type with no coercion.
+
+4. Explain how try-catch works and why it is important in async operations.
+
+`try` runs code and `catch` handles any thrown errors.
+In async code it prevents crashes by catching rejected promises or awaited errors.
+
+5. What’s the difference between type conversion and coercion?
+
+Type conversion is an explicit change by the developer, ex : `Number("5")`.
+Coercion happens automatically by JavaScript, ex : '"5" * 2` becomes `10`.
+
