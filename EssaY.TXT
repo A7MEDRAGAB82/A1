@@ -20,5 +20,5 @@ In async code it prevents crashes by catching rejected promises or awaited error
 5. What’s the difference between type conversion and coercion?
 
 Type conversion is an explicit change by the developer, ex : `Number("5")`.
-Coercion happens automatically by JavaScript, ex : '"5" * 2` becomes `10`.
+Coercion happens automatically by JavaScript, ex : '"5" * 2` becomes `10`. etfgsd
 
